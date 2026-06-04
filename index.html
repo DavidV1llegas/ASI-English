@@ -3,457 +3,290 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Strategic Proposal - ASI Transnational Agency</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>International Positioning Strategic Proposal - ASI</title>
   <style>
-    * {
+    body {
+      font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #1e293b;
+      line-height: 1.6;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: #0b0f16;
-      color: #e8edf5;
-      line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    .background-glow {
-      position: fixed;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(circle, rgba(0,119,255,0.15), transparent 70%);
-      top: -250px;
-      right: -200px;
-      z-index: 0;
-      pointer-events: none;
     }
 
     .container {
-      width: 90%;
-      max-width: 1200px;
-      margin: auto;
-      position: relative;
-      z-index: 2;
+      width: 85%;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
     }
 
     header {
-      padding: 120px 0 90px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 40px;
+      margin-bottom: 50px;
     }
 
     .eyebrow {
-      color: #5da9ff;
-      font-size: 14px;
-      letter-spacing: 2px;
+      color: #2563eb;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
-      margin-bottom: 20px;
-      font-weight: 600;
+      margin-bottom: 12px;
     }
 
     h1 {
-      font-size: 60px;
-      line-height: 1.05;
+      font-size: 42px;
+      color: #0f172a;
+      line-height: 1.2;
       font-weight: 800;
-      max-width: 900px;
-      margin-bottom: 30px;
+      margin: 0 0 20px 0;
     }
 
     .hero-text {
+      font-size: 18px;
+      color: #475569;
       max-width: 850px;
-      font-size: 20px;
-      color: #b4bfd1;
-    }
-
-    section {
-      padding: 90px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      line-height: 1.6;
     }
 
     h2 {
-      font-size: 38px;
-      margin-bottom: 28px;
+      font-size: 26px;
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 10px;
+      margin-top: 50px;
+      margin-bottom: 24px;
       font-weight: 700;
     }
 
     h3 {
-      font-size: 24px;
-      margin-bottom: 16px;
-      color: #ffffff;
+      font-size: 18px;
+      color: #1e3a8a;
+      margin-top: 30px;
+      margin-bottom: 12px;
+      font-weight: 700;
     }
 
     p {
-      color: #c3cede;
-      margin-bottom: 20px;
-      font-size: 17px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 28px;
-      margin-top: 40px;
-    }
-
-    .card {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 24px;
-      padding: 32px;
-      transition: 0.3s ease;
-      backdrop-filter: blur(10px);
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(93,169,255,0.35);
-    }
-
-    .card p {
-      margin-bottom: 0;
       font-size: 15px;
+      color: #334155;
+      margin-bottom: 20px;
+      text-align: justify;
     }
 
-    ul {
-      margin-top: 20px;
+    ul, ol {
+      margin-bottom: 24px;
       padding-left: 20px;
     }
 
     li {
-      margin-bottom: 14px;
-      color: #c6d1df;
-    }
-
-    .highlight {
-      background: linear-gradient(135deg, rgba(0,119,255,0.12), rgba(0,119,255,0.03));
-      border: 1px solid rgba(93,169,255,0.25);
-      padding: 40px;
-      border-radius: 28px;
-      margin-top: 40px;
-    }
-
-    .quote {
-      font-size: 30px;
-      line-height: 1.4;
-      font-weight: 600;
-      color: #ffffff;
-      max-width: 950px;
-    }
-
-    .phases {
-      display: grid;
-      gap: 24px;
-      margin-top: 40px;
-    }
-
-    .phase {
-      padding: 30px;
-      border-left: 4px solid #5da9ff;
-      background: rgba(255,255,255,0.025);
-      border-radius: 18px;
-    }
-
-    .pricing {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 30px;
-      margin-top: 50px;
-    }
-
-    .price-card {
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 28px;
-      padding: 40px;
-    }
-
-    .price-card.featured {
-      border: 1px solid rgba(93,169,255,0.4);
-      box-shadow: 0 0 40px rgba(0,119,255,0.12);
-    }
-
-    .price {
-      font-size: 48px;
-      font-weight: 800;
-      margin: 20px 0;
-      color: #ffffff;
-    }
-
-    .small {
       font-size: 15px;
-      color: #9eabc0;
-    }
-
-    footer {
-      padding: 80px 0 120px;
-      text-align: center;
-    }
-
-    .final-message {
-      font-size: 28px;
-      font-weight: 600;
-      max-width: 900px;
-      margin: auto;
+      color: #334155;
+      margin-bottom: 10px;
       line-height: 1.5;
     }
 
-    @media(max-width: 768px){
-      h1 {
-        font-size: 42px;
-      }
+    .critical-box {
+      background-color: #f8fafc;
+      border-left: 4px solid #dc2626;
+      padding: 24px;
+      margin: 30px 0;
+      border-radius: 0 8px 8px 0;
+    }
 
-      h2 {
-        font-size: 30px;
-      }
+    .critical-box h3 {
+      color: #991b1b;
+      margin-top: 0;
+    }
 
-      .quote {
-        font-size: 24px;
-      }
+    .highlight-box {
+      background-color: #f0fdf4;
+      border-left: 4px solid #16a34a;
+      padding: 24px;
+      margin: 30px 0;
+      border-radius: 0 8px 8px 0;
+    }
 
-      .price {
-        font-size: 38px;
-      }
+    .highlight-box h3 {
+      color: #14532d;
+      margin-top: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 30px 0 50px 0;
+    }
+
+    th {
+      background-color: #0f172a;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: left;
+      padding: 14px 18px;
+      border: 1px solid #0f172a;
+    }
+
+    td {
+      padding: 16px 18px;
+      font-size: 14px;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+
+    .price-tag {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    footer {
+      margin-top: 80px;
+      padding-top: 30px;
+      border-top: 1px solid #e2e8f0;
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
     }
   </style>
 </head>
 <body>
-  <div class="background-glow"></div>
 
-  <header>
-    <div class="container">
-      <div class="eyebrow">STRATEGIC PROPOSAL</div>
-      <h1>International Brand Positioning & Digital Presence Development for ASI Transnational Agency</h1>
+  <div class="container">
+    
+    <header>
+      <div class="eyebrow">Corporate Positioning</div>
+      <h1>International Brand Development & Strategic Management</h1>
       <p class="hero-text">
-        The objective of this proposal is to develop a comprehensive branding, positioning, and digital presence strategy capable of strengthening ASI’s perception as a professional, trustworthy, and competitive company within the international market, especially in the United States.
+        A comprehensive plan designed to audit, restructure, and project the digital presence of ASI Transnational Agency. The primary objective is to align the company's communication assets with the strict corporate standards required by the US B2B market.
       </p>
-    </div>
-  </header>
+    </header>
 
-  <section>
-    <div class="container">
-      <h2>Strategic Vision</h2>
+    <section>
+      <h2>1. Project Mission & Vision</h2>
+      <h3>Strategy Mission</h3>
+      <p>
+        To transform ASI's digital communication into an institutional tool for commercial validation. We do not aim to generate high-volume or recreational content; the absolute focus is to build a bilingual digital ecosystem that conveys technical authority, transnational operational capacity, and compliance to foreign institutional clients.
+      </p>
+      <h3>Positioning Vision</h3>
+      <p>
+        To evolve ASI into a mature, clean, and highly competitive communication infrastructure. The core purpose is for every digital asset to serve as an immediate tool for commercial validation, ensuring that any foreign partner perceives—from their very first visual contact—a solid, transparent organization with the technical capabilities required to back international operations.
+      </p>
+    </section>
 
-      <div class="highlight">
-        <div class="quote">
-          “Brands do not simply sell services. They build perception, generate trust, and create positioning in people’s minds.”
-        </div>
-      </div>
-
-      <div style="margin-top:40px;">
+    <section>
+      <div class="critical-box">
+        <h3>2. Technical Diagnosis: Critical Gaps & Internationalization Roadblocks</h3>
         <p>
-          ASI already has important foundations in place, including digital presence, website infrastructure, bilingual communication, and a clear vision for international expansion. However, there is a significant opportunity to evolve the brand into a stronger, more strategic, and internationally aligned corporate presence.
+          After analyzing the company's current digital footprint, I have identified critical vulnerabilities in both visual and written communication that neutralize expansion efforts into the US market:
         </p>
+        <ul>
+          <li><strong>Generic Stock-Heavy Visual Line:</strong> The recurring use of pre-made layouts and common stock templates lowers the perceived value of the brand. A transnational company requires unified visual criteria, custom brand textures, and a layout design that denotes technical sophistication.</li>
+          <li><strong>Limited Typographic Resources and Hierarchy:</strong> The lack of corporate-level font families and the incorrect use of reading hierarchies strip visual weight from key messages, causing important corporate announcements to look like amateur content.</li>
+          <li><strong>Lack of In-Depth Technical Content ("Fluff Content" Effect):</strong> Current publications and materials tend to be purely conceptual and obvious. An international B2B client looks for concrete data, regulatory understanding, clear process workflows, and evidence of real-world expertise.</li>
+          <li><strong>Flat or Literally Translated English:</strong> The corporate English-speaking market instantly detects content generated by translation software or written without business cultural context. To connect with decision-makers, communication must leverage native US business terminology (Business English), demonstrating absolute mastery of its operational jargon.</li>
+        </ul>
+      </div>
+    </section>
 
+    <section>
+      <h2>3. Detailed Work Plan</h2>
+      
+      <h3>Phase 1: Asset Audit & Linguistic Diagnosis</h3>
+      <p>
+        An in-depth analysis of all corporate communication issued over the past year. Evaluation of the current website usability, content architecture, and typographic mapping. Technical review of the linguistic quality across English-facing platforms.
+      </p>
+
+      <h3>Phase 2: B2B Messaging Architecture & Internationalization</h3>
+      <p>
+        Defining core commercial value matrices. Corporate rewriting of institutional company profiles, standardization of bilingual terminology, and tailoring the brand's tone of voice toward a polished, technical, and rigorous standard.
+      </p>
+
+      <h3>Phase 3: Visual Redesign & Identity Evolution</h3>
+      <p>
+        Creation of an operational style manual for digital channels. This includes the selection and implementation of premium corporate typography, definition of high-contrast color palettes, development of exclusive design grids for LinkedIn, and corporate photography guidelines to eliminate the generic stock look.
+      </p>
+
+      <h3>Phase 4: Content Engineering & Authority Building</h3>
+      <p>
+        Conceptualization and copywriting of high-value technical assets. Development of case studies, operational analysis of transnational workflows, and articles signed by executive leadership to prove that ASI thoroughly understands its clients' logistical and legal pain points.
+      </p>
+
+      <h3>Phase 5: Corporate Ecosystem Optimization (LinkedIn Premium Focus)</h3>
+      <p>
+        Restructuring the LinkedIn company page and providing strategic guidance for key executives' profiles. The goal is to ensure the company's presence on this network serves as a flawless institutional business card during organic searches or direct outreach abroad.
+      </p>
+
+      <h3>Phase 6: Supporting Commercial Material Design</h3>
+      <p>
+        Technical and aesthetic development of tools utilized by the sales team: interactive brochures, high-fidelity service pitches, and monthly report templates that follow the same premium international guidelines.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Investment Structure & Scope</h2>
+      <p>
+        The two proposed engagement models are outlined below. Fees reflect the allocation of senior professionals specializing in B2B identity design, corporate brand strategy, and bilingual corporate copywriters.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 45%;">Service Scope</th>
+            <th style="width: 27.5%;">Tier 1: Consulting & Positioning</th>
+            <th style="width: 27.5%;">Tier 2: Direction & Full Implementation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Art Direction & Design</strong></td>
+            <td>Visual evolution, integration of new typography, and graphic guidelines for digital channels.</td>
+            <td>Advanced design, on-demand visual production, and ongoing graphic development for corporate reports and sales presentations.</td>
+          </tr>
+          <tr>
+            <td><strong>Strategic Copywriting</strong></td>
+            <td>Bilingual copywriting for brand pillars and oversight of core institutional copy.</td>
+            <td>Ongoing native Business English copywriting for all channels, specialized articles, and in-depth B2B content.</td>
+          </tr>
+          <tr>
+            <td><strong>Priority Channels</strong></td>
+            <td>Corporate LinkedIn and strategic optimization of general communications.</td>
+            <td>Corporate LinkedIn, key company spokesperson profiles, web communication support, and sales collateral.</td>
+          </tr>
+          <tr>
+            <td><strong>Strategic Consulting</strong></td>
+            <td>Monthly milestone review session and brand alignment strategy.</td>
+            <td>Weekly executive consultation, audience response analysis, and real-time tactical adjustments.</td>
+          </tr>
+          <tr>
+            <td><strong>Monthly Investment</strong></td>
+            <td><span class="price-tag">$4,500,000 COP</span><br><small style="color:#64748b;">Proposed Monthly Fee</small></td>
+            <td><span class="price-tag">$6,500,000 COP</span><br><small style="color:#64748b;">Proposed Monthly Fee</small></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="highlight-box">
+        <h3>Commercial Transparency Note</h3>
         <p>
-          The objective is not simply to maintain social media activity, but to build a brand perception capable of communicating authority, professionalism, stability, and differentiation within a highly competitive market.
+          This proposal is built on the premise that ASI does not require standard social media management, but rather a structural intervention in its business reputation and identity. Understanding the nature of this project, the deliverables, work timeline, and final budget scheme remain fully open to direct review and adjustment, aiming to scale the investment flexibly based on the company's immediate priorities.
         </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section>
-    <div class="container">
-      <h2>Key Opportunities Identified</h2>
+    <footer>
+      <p>CONFIDENTIAL Strategic Proposal for ASI Transnational Agency • 2026</p>
+    </footer>
 
-      <div class="grid">
-        <div class="card">
-          <h3>Brand Identity</h3>
-          <p>
-            The brand has strong potential to evolve into a more premium, consistent, and corporate identity capable of generating stronger international perception.
-          </p>
-        </div>
+  </div>
 
-        <div class="card">
-          <h3>Strategic Content</h3>
-          <p>
-            Some current content feels generic and lacks differentiation. A more strategic communication approach focused on authority, trust, and positioning is necessary.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>International Presence</h3>
-          <p>
-            There is real potential to connect with companies and clients in the United States, but the visual and corporate communication needs further strengthening.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Brand Credibility</h3>
-          <p>
-            Every aspect of the digital presence should communicate professionalism, transparency, operational capacity, and corporate stability.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>Project Objectives</h2>
-
-      <ul>
-        <li>Strengthen ASI’s positioning as a professional and internationally competitive brand.</li>
-        <li>Improve the company’s visual and corporate perception.</li>
-        <li>Develop a stronger and more differentiated content strategy.</li>
-        <li>Increase brand authority and digital relevance.</li>
-        <li>Optimize communication to better connect with international audiences.</li>
-        <li>Build stronger brand recognition and long-term positioning.</li>
-        <li>Create a more solid, consistent, and strategically aligned brand identity.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>Work Plan</h2>
-
-      <div class="phases">
-        <div class="phase">
-          <h3>Phase 1 — Audit & Strategic Analysis</h3>
-          <p>
-            Review and analysis of social media platforms, website structure, current communication, digital presence, competitors, and strategic positioning opportunities.
-          </p>
-        </div>
-
-        <div class="phase">
-          <h3>Phase 2 — Positioning Strategy Development</h3>
-          <p>
-            Definition of communication pillars, tone of voice, brand differentiation, strategic messaging, and U.S.-focused positioning direction.
-          </p>
-        </div>
-
-        <div class="phase">
-          <h3>Phase 3 — Brand Evolution & Visual Direction</h3>
-          <p>
-            Optimization of brand identity, visual consistency, corporate aesthetics, and strategic visual perception.
-          </p>
-        </div>
-
-        <div class="phase">
-          <h3>Phase 4 — Strategic Content Development</h3>
-          <p>
-            Creation of content focused on authority, trust, B2B positioning, brand recognition, and international communication.
-          </p>
-        </div>
-
-        <div class="phase">
-          <h3>Phase 5 — Digital Presence & LinkedIn Positioning</h3>
-          <p>
-            Strengthening ASI’s professional digital presence through social media optimization and strategic LinkedIn positioning.
-          </p>
-        </div>
-
-        <div class="phase">
-          <h3>Phase 6 — Corporate & Commercial Materials</h3>
-          <p>
-            Development of presentations, brochures, institutional documents, and strategic visual materials aligned with the company’s identity and objectives.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>Responsibilities & Scope</h2>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Branding & Creative Direction</h3>
-          <p>
-            Brand evolution, visual consistency, corporate identity enhancement, and creative direction.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Strategic Marketing</h3>
-          <p>
-            Development of strategies focused on positioning, brand strengthening, recognition, and growth.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Communication & Content</h3>
-          <p>
-            Bilingual content creation, corporate communication, and strategic messaging for international audiences.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Digital Presence Management</h3>
-          <p>
-            Strategic optimization of social media platforms, LinkedIn presence, and overall digital communication.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>Financial Proposal</h2>
-
-      <div class="pricing">
-        <div class="price-card featured">
-          <h3>Strategic Brand Positioning Proposal</h3>
-          <div class="price">COP $4,500,000</div>
-          <p class="small">Monthly Investment</p>
-
-          <ul>
-            <li>Brand positioning and strategic development.</li>
-            <li>Creative direction and corporate branding.</li>
-            <li>Strategic content development.</li>
-            <li>Bilingual communication and international presence.</li>
-            <li>Social media and LinkedIn optimization.</li>
-            <li>Corporate visual support and materials.</li>
-          </ul>
-
-          <p style="margin-top:24px;">
-            The final scope may be adjusted and negotiated according to the company’s specific needs, priorities, and strategic objectives.
-          </p>
-        </div>
-
-        <div class="price-card">
-          <h3>Comprehensive Strategic Direction</h3>
-          <div class="price">COP $8,000,000</div>
-          <p class="small">Monthly Investment</p>
-
-          <ul>
-            <li>Expanded international positioning development.</li>
-            <li>Stronger focus on growth and brand expansion.</li>
-            <li>Advanced strategic content production.</li>
-            <li>Broader creative and corporate support.</li>
-            <li>Continuous strengthening of digital and commercial presence.</li>
-            <li>Higher level of strategic involvement and execution.</li>
-          </ul>
-
-          <p style="margin-top:24px;">
-            This proposal involves a more comprehensive strategic partnership focused on long-term growth, positioning, and international brand development.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container">
-      <div class="final-message">
-        Brand positioning is not an immediate process, but it is a strategic necessity for companies seeking to grow, remain relevant, and generate trust within highly competitive international markets such as the United States.
-      </div>
-    </div>
-
-    <div style="margin-top:60px; opacity:0.9; text-align:center;">
-      <p style="font-size:18px; color:#ffffff; font-weight:600; margin-bottom:6px;">
-        David López Villegas
-      </p>
-      <p style="font-size:15px; color:#9eabc0;">
-        Graphic Designer • Branding & Digital Strategy • Creative Direction & Brand Positioning
-      </p>
-    </div>
-  </footer>
 </body>
 </html>
